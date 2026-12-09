@@ -1,4 +1,7 @@
-:root {
+:root   
+--font-body: 'Be Vietnam Pro', system-ui, sans-serif;
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+{
   --cream: #FAF7F2;
   --cream-2: #F3ECE2;
   --blush: #F6D6DE;
